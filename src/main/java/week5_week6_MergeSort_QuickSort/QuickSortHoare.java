@@ -1,6 +1,6 @@
 package week5_week6_MergeSort_QuickSort;
 
-public class QuickSort {
+public class QuickSortHoare {
     public static boolean less(Comparable v, Comparable w){
         return v.compareTo(w) < 0;
     }

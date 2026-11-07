@@ -82,7 +82,7 @@ public class SimpleTextEditorUpgrade {
                         currentText.delete(currentText.length() - k, currentText.length());
                     }else if(current.type == 2){
                         String textRestore =  current.textRestore;
-                        currentText.append(textRestore);
+                        currentText.append(textRestore);    
                     }
                 }
             }
